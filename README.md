@@ -58,6 +58,3 @@ The analysis script contains commented queries. Uncomment and run each section t
 
 A small online retailer wants to understand its sales performance, identify valuable and repeat customers, discover its best-performing products, and monitor stock levels. This database provides a structured way to answer those questions with SQL.
 
-## Notes
-
-The records are fictional sample data created for demonstration. This is a learning/portfolio project, not a production retail database.
